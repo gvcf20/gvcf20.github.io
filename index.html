@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Vaz — Projects</title>
+  <meta name="description" content="Projects by Gabriel Vaz, Electrical Engineering student working on robotics, quantitative finance and machine learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232563eb'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>G</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#">gabriel<span>.vaz</span></a>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/gvcf20" target="_blank" rel="noopener">GitHub</a>
+        <button id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="eyebrow">Electrical Engineering · UFMG</p>
+      <h1>Hi, I'm Gabriel Vaz.</h1>
+      <p class="lead">
+        I build things at the intersection of <strong>quantitative finance</strong>,
+        <strong>robotics</strong> and <strong>machine learning</strong>, from portfolio
+        backtesting systems to robot swarms and motion planners.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/gvcf20" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+    </section>
+
+    <section id="featured" class="wrap">
+      <h2>Featured</h2>
+      <div class="grid" id="featured-grid"></div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <div class="section-head">
+        <h2>All projects</h2>
+        <div class="filters" role="tablist">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="finance">Finance</button>
+          <button class="chip" data-filter="robotics">Robotics</button>
+          <button class="chip" data-filter="ml">ML</button>
+          <button class="chip" data-filter="other">Other</button>
+        </div>
+      </div>
+      <div class="grid" id="project-grid"></div>
+    </section>
+
+    <section id="about" class="wrap about">
+      <h2>About</h2>
+      <p>
+        I'm an Electrical Engineering student at UFMG, most interested in finance. My
+        undergraduate research focuses on portfolio optimization and backtesting; you can
+        find it at <a href="https://github.com/IC-Gabriel-Vaz" target="_blank" rel="noopener">IC-Gabriel-Vaz</a>.
+        I also work on robotics (motion planning, manipulators, swarm control) and machine learning.
+      </p>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> Gabriel Vaz Cançado Ferreira</span>
+    <a href="https://github.com/gvcf20" target="_blank" rel="noopener">github.com/gvcf20</a>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
