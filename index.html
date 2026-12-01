@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gabriel Vaz — Projects</title>
-  <meta name="description" content="Projects by Gabriel Vaz, Electrical Engineering student working on robotics, quantitative finance and machine learning.">
+  <title>Gabriel Vaz</title>
+  <meta name="description" content="Gabriel Vaz, Electrical Engineering student at UFMG working on quantitative finance, robotics and machine learning.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -14,58 +14,163 @@
 <body>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="#">gabriel<span>.vaz</span></a>
-      <nav>
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="https://github.com/gvcf20" target="_blank" rel="noopener">GitHub</a>
-        <button id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+      <a class="brand" href="#about">gabriel<span>.vaz</span></a>
+      <button id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+    </div>
+    <div class="wrap">
+      <nav class="tabs" role="tablist" aria-label="Sections">
+        <a role="tab" href="#about" data-tab="about">About me</a>
+        <a role="tab" href="#academic" data-tab="academic">Academic projects</a>
+        <a role="tab" href="#personal" data-tab="personal">Personal projects</a>
+        <a role="tab" href="#contact" data-tab="contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero wrap">
-      <p class="eyebrow">Electrical Engineering · UFMG</p>
-      <h1>Hi, I'm Gabriel Vaz.</h1>
-      <p class="lead">
-        I build things at the intersection of <strong>quantitative finance</strong>,
-        <strong>robotics</strong> and <strong>machine learning</strong>, from portfolio
-        backtesting systems to robot swarms and motion planners.
-      </p>
-      <div class="cta">
-        <a class="btn primary" href="#projects">See my projects</a>
-        <a class="btn" href="https://github.com/gvcf20" target="_blank" rel="noopener">GitHub profile</a>
-      </div>
-    </section>
-
-    <section id="featured" class="wrap">
-      <h2>Featured</h2>
-      <div class="grid" id="featured-grid"></div>
-    </section>
-
-    <section id="projects" class="wrap">
-      <div class="section-head">
-        <h2>All projects</h2>
-        <div class="filters" role="tablist">
-          <button class="chip active" data-filter="all">All</button>
-          <button class="chip" data-filter="finance">Finance</button>
-          <button class="chip" data-filter="robotics">Robotics</button>
-          <button class="chip" data-filter="ml">ML</button>
-          <button class="chip" data-filter="other">Other</button>
+  <main class="wrap">
+    <section class="panel" id="panel-about" role="tabpanel" data-panel="about">
+      <div class="profile">
+        <img class="avatar" src="https://github.com/gvcf20.png?size=320" alt="Photo of Gabriel Vaz" width="120" height="120">
+        <div>
+          <h1>About me</h1>
+          <p class="name">Gabriel Vaz Cançado Ferreira</p>
         </div>
       </div>
-      <div class="grid" id="project-grid"></div>
+
+      <p class="intro">
+        Brazilian electrical engineer with an emphasis in robotics and a deep passion for
+        financial markets, with 1+ year of experience in algorithmic high-frequency trading.
+        My interests include portfolio optimization, machine learning and AI for finance.
+      </p>
+
+      <h2>Education</h2>
+      <div class="timeline">
+        <article class="entry">
+          <header>
+            <h3>Universidade Federal de Minas Gerais (UFMG)</h3>
+            <span class="where">Belo Horizonte, MG, Brazil</span>
+          </header>
+          <div class="role"><em>Bachelor of Electrical Engineering</em><span class="when">Expected 2026</span></div>
+          <ul>
+            <li><strong>GPA:</strong> 85/100</li>
+            <li><strong>Honors:</strong> Third place winner in the Itaú Quantamental 2023, promoted by Itaú Asset Management.</li>
+            <li><strong>Relevant coursework:</strong> Computer engineering, derivatives, signal processing.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>Technische Universität Clausthal (TUC)</h3>
+            <span class="where">Clausthal-Zellerfeld, Lower Saxony, Germany</span>
+          </header>
+          <div class="role"><em>Exchange semester in the Master's Program in Computer Science</em><span class="when">2025</span></div>
+          <ul>
+            <li><strong>GPA:</strong> 3.23 / 4.0</li>
+            <li><strong>Coursework:</strong> Statistical Data Science, Optimization for Engineering, Digital Entrepreneurship, Multi-Agent Systems (24 ECTS).</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>Instituto de Matemática Pura e Aplicada (IMPA)</h3>
+            <span class="where">Rio de Janeiro, RJ, Brazil</span>
+          </header>
+          <div class="role"><em>Summer course in Machine Learning</em><span class="when">2026</span></div>
+          <ul>
+            <li><strong>Relevant coursework:</strong> Supervised learning, regression and classification methods, model selection and cross-validation, ensemble methods (boosting, random forests), kernel methods and SVM, deep learning fundamentals.</li>
+          </ul>
+          <div class="role"><em>Summer course in Mathematical Economics</em><span class="when">2024</span></div>
+          <ul>
+            <li><strong>Relevant coursework:</strong> Microeconomics, optimization, game theory.</li>
+          </ul>
+        </article>
+      </div>
+
+      <h2>Work &amp; leadership experience</h2>
+      <div class="timeline">
+        <article class="entry">
+          <header>
+            <h3>Ark International Group</h3>
+            <span class="where">Sydney, NSW, Australia</span>
+          </header>
+          <div class="role"><em>Derivatives Trader</em><span class="when">Jul 2025 – present</span></div>
+          <ul>
+            <li>Ark is a proprietary systematic trading firm specializing in high- and medium-frequency strategies. I work full-time managing the North/South American trading session for crypto and equity derivatives, being responsible for asset pricing, monitoring market movements, handling margin requirements, and executing trades in real time. My role also involves researching, backtesting, and developing new systematic trading strategies to enhance performance and risk management.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>Encore Asset Management</h3>
+            <span class="where">São Paulo, SP, Brazil</span>
+          </header>
+          <div class="role"><em>Quantitative Research Summer Intern</em><span class="when">Feb 2025 – Apr 2025</span></div>
+          <ul>
+            <li>As a quantitative analyst I implemented robust estimation methods for enhancing the covariance matrix stability and worked on the development of multiple portfolio optimization methods, improving the performance of different investment strategies. Also developed a novel approach for constructing beta-neutral portfolios.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>DCC/UFMG</h3>
+            <span class="where">Belo Horizonte, MG, Brazil</span>
+          </header>
+          <div class="role"><em>Undergraduate Researcher</em><span class="when">Apr 2023 – Feb 2025</span></div>
+          <ul>
+            <li>As a scientific initiation scholarship holder, under the guidance of Professor Cristiano Arbex from the Department of Computer Science at UFMG, I worked on developing portfolio optimization models and software development for finance.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>Kinea Investimentos</h3>
+            <span class="where">São Paulo, SP, Brazil</span>
+          </header>
+          <div class="role"><em>Summer Intern</em><span class="when">Jan 2024 – Mar 2024</span></div>
+          <ul>
+            <li>I worked on the data team, where I developed applications for automating the checking and processing of large amounts of data for investment funds using generative AI.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h3>UFMG Finance Club</h3>
+            <span class="where">Belo Horizonte, MG, Brazil</span>
+          </header>
+          <div class="role"><em>Head of the Quantitative Finance Committee</em><span class="when">Aug 2023 – Nov 2025</span></div>
+          <ul>
+            <li>The Quantitative Finance Committee of the UFMG Finance Club is a study group within the Finance League that aims to delve into the study of systematic investment strategies, risk analysis, and software development for finance. Additionally, I actively participate in finance and data competitions.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <section id="about" class="wrap about">
-      <h2>About</h2>
-      <p>
-        I'm an Electrical Engineering student at UFMG, most interested in finance. My
-        undergraduate research focuses on portfolio optimization and backtesting; you can
-        find it at <a href="https://github.com/IC-Gabriel-Vaz" target="_blank" rel="noopener">IC-Gabriel-Vaz</a>.
-        I also work on robotics (motion planning, manipulators, swarm control) and machine learning.
-      </p>
+    <section class="panel" id="panel-academic" role="tabpanel" data-panel="academic" hidden>
+      <h1>Academic projects</h1>
+      <p class="intro">Coursework and research projects from UFMG, TU Clausthal and IMPA.</p>
+      <div id="academic-list"></div>
+    </section>
+
+    <section class="panel" id="panel-personal" role="tabpanel" data-panel="personal" hidden>
+      <h1>Personal projects</h1>
+      <p class="intro">Products I build on my own time.</p>
+      <div class="grid wide" id="personal-list"></div>
+    </section>
+
+    <section class="panel" id="panel-contact" role="tabpanel" data-panel="contact" hidden>
+      <h1>Contact</h1>
+      <div class="contact-links">
+        <a class="contact" href="https://www.linkedin.com/in/gabrielvazcancadoferreira/" target="_blank" rel="noopener">
+          <span class="label">LinkedIn</span>
+          <span class="handle">in/gabrielvazcancadoferreira</span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="contact" href="https://github.com/gvcf20" target="_blank" rel="noopener">
+          <span class="label">GitHub</span>
+          <span class="handle">github.com/gvcf20</span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
     </section>
   </main>
 

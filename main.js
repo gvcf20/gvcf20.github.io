@@ -1,22 +1,43 @@
-const LABELS = { finance: "Finance", robotics: "Robotics", ml: "ML", other: "Other" };
+// Tabs: the URL hash (#about, #academic, #personal, #contact) picks the visible panel,
+// so each tab is linkable and the back button works.
+const TABS = ["about", "academic", "personal", "contact"];
 
+function showTab() {
+  const current = location.hash.slice(1);
+  const tab = TABS.includes(current) ? current : "about";
+  document.querySelectorAll("[data-panel]").forEach((p) => {
+    p.hidden = p.dataset.panel !== tab;
+  });
+  document.querySelectorAll("[data-tab]").forEach((a) => {
+    const active = a.dataset.tab === tab;
+    a.classList.toggle("active", active);
+    a.setAttribute("aria-selected", active);
+  });
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", showTab);
+showTab();
+
+// Project cards (data lives in projects.js)
 function card(p) {
-  const el = document.createElement("a");
-  el.className = "card";
-  el.href = p.demo || p.repo;
-  el.target = "_blank";
-  el.rel = "noopener";
-  el.dataset.category = p.category;
+  const link = p.demo || p.repo;
+  const el = document.createElement(link ? "a" : "div");
+  el.className = link ? "card" : "card static";
+  if (link) {
+    el.href = link;
+    el.target = "_blank";
+    el.rel = "noopener";
+  }
 
   const top = document.createElement("div");
   top.className = "card-top";
-  const cat = document.createElement("span");
-  cat.className = `cat cat-${p.category}`;
-  cat.textContent = LABELS[p.category] || p.category;
+  const course = document.createElement("span");
+  course.className = "course";
+  course.textContent = p.course || "";
   const arrow = document.createElement("span");
   arrow.className = "arrow";
-  arrow.textContent = "↗";
-  top.append(cat, arrow);
+  arrow.textContent = link ? "↗" : "";
+  top.append(course, arrow);
 
   const h = document.createElement("h3");
   h.textContent = p.name;
@@ -35,25 +56,17 @@ function card(p) {
   return el;
 }
 
-const featuredGrid = document.getElementById("featured-grid");
-const grid = document.getElementById("project-grid");
-
-PROJECTS.filter((p) => p.featured).forEach((p) => featuredGrid.append(card(p)));
-
-function render(filter) {
-  grid.replaceChildren(
-    ...PROJECTS.filter((p) => filter === "all" || p.category === filter).map(card)
-  );
+const academicList = document.getElementById("academic-list");
+for (const { group, projects } of ACADEMIC) {
+  const h = document.createElement("h2");
+  h.textContent = group;
+  const grid = document.createElement("div");
+  grid.className = "grid";
+  grid.append(...projects.map(card));
+  academicList.append(h, grid);
 }
-render("all");
 
-document.querySelectorAll(".chip").forEach((btn) =>
-  btn.addEventListener("click", () => {
-    document.querySelectorAll(".chip").forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    render(btn.dataset.filter);
-  })
-);
+document.getElementById("personal-list").append(...PERSONAL.map(card));
 
 // Theme toggle (remembers choice; defaults to system preference)
 const root = document.documentElement;
