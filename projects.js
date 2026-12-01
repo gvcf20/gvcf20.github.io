@@ -4,6 +4,18 @@
 // Academic projects, shown in groups on the "Academic projects" tab.
 const ACADEMIC = [
   {
+    group: "Engineering thesis",
+    projects: [
+      {
+        name: "NewsManager",
+        description: "LLM-extracted news graphs for covariance estimation and portfolio selection. A local LLM (Qwen2.5-14B) turns 12.7M financial news articles into 1.27M relations between companies and economic entities, which build a dynamic knowledge graph linked to tickers. Statistical tests (Fama-MacBeth, QAP) show that shared exposure to entities like the Fed, oil or China predicts future stock correlation, and a pre-registered backtest engine checks whether that signal yields better out-of-sample portfolios.",
+        course: "Electrical Engineering final thesis · UFMG · 2026 · Advisor: Prof. Cristiano Arbex Valle",
+        tags: ["Python", "LLMs", "Knowledge graphs", "Portfolio optimization"],
+        repo: "https://github.com/SieveProject/NewsManager",
+      },
+    ],
+  },
+  {
     group: "Robotics",
     projects: [
       {
